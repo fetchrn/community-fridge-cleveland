@@ -63,7 +63,7 @@ export default function Navbar() {
               </li>
             ))}
             <li>
-              <Button variant="secondary" size="sm" href="/donate">
+              <Button variant="secondary" size="sm" href="/get-involved#donate">
                 Donate
               </Button>
             </li>
@@ -145,7 +145,7 @@ export default function Navbar() {
             <Button
               variant="secondary"
               size="md"
-              href="/donate"
+              href="/get-involved#donate"
               className="w-full text-center"
               onClick={() => setMobileOpen(false)}
             >

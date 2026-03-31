@@ -92,7 +92,7 @@ export const FOOTER_PAGES = [
 ] as const;
 
 export const FOOTER_ACTIONS = [
-  { label: "Donate", href: "/donate" },
+  { label: "Donate", href: "/get-involved#donate" },
   { label: "Volunteer", href: "/get-involved#volunteer" },
   { label: "Partner With Us", href: "/get-involved#partner" },
   { label: "Start a Fridge", href: "/get-involved#start" },

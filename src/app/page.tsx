@@ -317,7 +317,7 @@ function CTABanner() {
             movement is nothing without its people.
           </p>
           <div className="flex flex-col sm:flex-row items-center gap-4 mt-4">
-            <Button variant="primary" size="lg" href="/donate" className="min-w-[180px]">
+            <Button variant="primary" size="lg" href="/get-involved#donate" className="min-w-[180px]">
               Donate Now
             </Button>
             <Button variant="outline" size="lg" href="/get-involved" className="min-w-[180px]">

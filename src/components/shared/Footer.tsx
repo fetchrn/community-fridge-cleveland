@@ -145,13 +145,7 @@ export default function Footer() {
             &copy; 2026 Community Fridge Cleveland. Not a 501(c)(3). Just
             neighbors.
           </p>
-          <p>
-            Built with{" "}
-            <span role="img" aria-label="love">
-              
-            </span>{" "}
-            by Dakshit Raj
-          </p>
+          <p>Built by Dakshit Raj</p>
         </div>
       </div>
     </footer>
